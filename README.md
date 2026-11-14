@@ -11,6 +11,7 @@ Perception and control on small hardware, tested in simulation first and then on
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aksingh06/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=IHw9I1cAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-8791-1869)
+[![X](https://img.shields.io/badge/X-@aksingh__dev-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aksingh_dev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aksingh5114@gmail.com)
 
 </div>
@@ -131,4 +132,4 @@ More projects, including FieldLens, Dragoman and jobtrawl, are on my [portfolio]
 
 ## Reach me
 
-[aryankumarsingh.dev](https://www.aryankumarsingh.dev) · [LinkedIn](https://www.linkedin.com/in/aksingh06/) · aksingh5114@gmail.com
+[aryankumarsingh.dev](https://www.aryankumarsingh.dev) · [LinkedIn](https://www.linkedin.com/in/aksingh06/) · [X](https://x.com/aksingh_dev) · aksingh5114@gmail.com
