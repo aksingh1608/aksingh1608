@@ -2,7 +2,7 @@
 
 # Aryan Kumar Singh
 
-**Physical AI and robotics researcher · Berlin**
+**AI researcher and engineer · Physical AI and Health AI · Berlin**
 
 I build robots and sensing systems that can be trusted around people.<br>
 Perception and control on small hardware, tested in simulation first and then on the real robot.
@@ -20,11 +20,11 @@ Perception and control on small hardware, tested in simulation first and then on
 
 ## About
 
+- **Student Researcher at [Applied Perception](https://www.appliedperception.de/team/aryan-kumar-singh)**, Berlin, since Oct 2026: embodied AI, physics simulation for robotics and computer vision on edge hardware.
 - **MSc Artificial Intelligence** at the Berlin School of Business and Innovation (BSBI), degree awarded by the University for the Creative Arts (UCA), UK. Expected Aug 2027.
-- **Volunteer researcher, co-founder and technical lead at [Barycenter Lab](https://www.barycenterlab.de)**, Berlin, since Oct 2026. I lead a team of three building Kiko, a home companion robot.
 - **Mentors:** [Dr. Fahmid Al Farid](https://scholar.google.com/citations?user=trrQoEYAAAAJ) (AI and computer vision) and [Dr. Syed Arslan Abbas Rizvi](https://scholar.google.com/citations?user=777mb4wAAAAJ) (robotics, mechatronics and control).
-- **Three years in production ML and LLM systems** before the MSc: Founding AI Engineer at EMRA AI, and Product Manager and Technical Lead at Mioneer, where I led the retrieval work that raised accuracy on real user queries from 60% to 89%.
-- **Publications:** two IEEE ICEECT 2024 papers (one as first author) and a paper under review at an IEEE Transactions journal.
+- **Production ML and LLM systems before the MSc:** Founding AI Engineer at EMRA AI, where I built and deployed the LLM and RAG stack for a wellness app on iOS, Android and web, and Product Manager and Technical Lead at Mioneer, where I led the retrieval work that raised accuracy on real user queries from 60% to 89%.
+- **Publications:** two IEEE ICEECT 2024 papers (one as first author) and a first-author paper under review at an IEEE Transactions journal.
 - **Open to** research internships, working student and HiWi roles now, and full-time research engineering roles from February 2027.
 
 ---
@@ -33,14 +33,22 @@ Perception and control on small hardware, tested in simulation first and then on
 
 ### Physical AI
 
-**Kiko: home companion robot** · Barycenter Lab · in build, code private for now<br>
-A small home robot that learns to recognize its owner and keeps recognizing them for weeks, using sight, voice and touch, all on the robot with no cloud. Vision, speech and memory run on an NVIDIA Jetson Orin Nano with ROS 2. An ESP32-S3 runs the body with a 300 ms safety watchdog. The body is designed in CadQuery (early parts in Fusion 360): 5 revisions, 207 screw joints, 14 PETG plates. Every behaviour is tested in Gazebo and NVIDIA Isaac Sim before it runs on the robot.
+**Kiko: home companion robot** · research robot in build, code private for now<br>
+A small home robot designed to learn its owner and keep recognising them over weeks, using sight, voice and touch, offline by default. Vision, speech and memory run on an NVIDIA Jetson Orin Nano with ROS 2. An ESP32-S3 runs the body with a 300 ms safety watchdog. The body is designed in CadQuery (early parts in Fusion 360): 5 revisions, 207 screw joints, 14 PETG plates. Behaviours are developed in simulation first: a MuJoCo digital twin with a trained driving and following policy, also tested in NVIDIA Isaac Sim and Gazebo.
 
 **[Apex](https://github.com/aksingh1608/Apex)** · PyBullet, ROS 2<br>
 An interactive PyBullet world with object semantics and a goal-driven autonomous racing robot with live monitoring in ROS 2. 3 laps with zero contact events, 42 automated tests.
 
 **[Beacon](https://github.com/aksingh1608/turtlebot3-beacon)** · ROS 2, Gazebo<br>
 A vision-guided TurtleBot3 that finds a red marker with its camera, centres it, drives to it and stops. Ten scripted trials with occlusion, every run logged, misses included. 15 tests.
+
+**[SpotZero](https://github.com/aksingh1608/SpotZero)** · Jetson, TensorRT · MIT<br>
+Few-shot visual defect inspection that learns a defect class from about 20 images and runs on site on a Jetson, so no image leaves the building. Three swappable backends: PatchCore-light, anomalib PatchCore and YOLOv8.
+
+### Health AI
+
+**NeuroPrism: explainable brain health AI** · in progress, code release planned<br>
+A multimodal model that reads EEG, facial behaviour, speech and interview text to find markers of depression and ADHD across five public clinical datasets, and explains its findings in plain language. A companion app, NeuroPrism Diary, collects two minutes of consented data a day. Research project, not a medical device.
 
 ### Research and evaluation
 
@@ -50,13 +58,7 @@ A vision-guided TurtleBot3 that finds a red marker with its camera, centres it, 
 **[Glidepath](https://github.com/aksingh1608/glidepath)** · calibrated forecasting<br>
 Forecasts aircraft landing times from open ADS-B tracks with calibrated 80% intervals, and measures when a forecast becomes trustworthy: a trust lead of 7.2 minutes against 1.4 for the baseline. 17 tests.
 
-**NeuroPrism: explainable brain health AI** · in progress, code release planned<br>
-A multimodal model that reads EEG, facial behaviour, speech and interview text to find markers of depression and ADHD across five public clinical datasets, and explains its findings in plain language. A companion app, NeuroPrism Diary, collects two minutes of consented data a day. Research project, not a medical device.
-
-### Systems on the edge
-
-**[SpotZero](https://github.com/aksingh1608/SpotZero)** · Jetson, TensorRT · MIT<br>
-Few-shot visual defect inspection that learns a defect class from about 20 images and runs on site on a Jetson, so no image leaves the building. Three swappable backends: PatchCore-light, anomalib PatchCore and YOLOv8.
+### Systems and tools
 
 **[Purser](https://github.com/purser-sh/purser)** · sole author · Apache 2.0<br>
 A local console that meters, caps and audits coding agents across 8 providers, with a hash-chained token ledger, a budget governor and a tamper-evident audit log you can verify from the CLI. 300+ tests.
@@ -123,10 +125,10 @@ More projects, including FieldLens, Dragoman and jobtrawl, are on my [portfolio]
 
 ## Now
 
-- Finishing Kiko v1 for its first public demo
-- KKT forecast combination paper under review at an IEEE Transactions journal
+- Student research at Applied Perception: embodied AI and physics simulation
+- Testing Kiko in simulation ahead of real-world trials
 - Building NeuroPrism and preparing its code release
-- Secure RAG for Banking: threat modelling, guardrails and red-teaming for an LLM assistant
+- KKT forecast combination paper under review at an IEEE Transactions journal
 
 ---
 
